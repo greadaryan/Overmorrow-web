@@ -16,3 +16,8 @@ A lightweight, self-contained, single-file Material 3 Expressive weather web app
 - **Alerts & Settings:** In-app weather alerts panel and user preference toggles.
 
 ## Project Structure
+
+```text
+overmorrow-web/
+├── index.html   # Complete self-contained web app (HTML, CSS, JS)
+├── README.md    # Project documentation
